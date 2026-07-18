@@ -1,0 +1,8 @@
+services:
+  network-toolkit:
+    build: .
+    container_name: network-toolkit
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./logs:/app/logs
