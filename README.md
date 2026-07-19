@@ -21,7 +21,7 @@ A Linux network troubleshooting toolkit built with Bash and Docker.
 ## Run
 
 ```bash
-docker compose up --build
+docker compose run --rm network-toolkit 
 ```
 
 ## Project Structure
